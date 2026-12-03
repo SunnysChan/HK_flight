@@ -59,7 +59,7 @@ try:
         print("No flights found for this date.")
     else:
         counter = Counter(destinations)
-        finale=[[datetime.datetime.now(datetime.UTC).strftime("%m-%d %H:%M"),' ',' ',' ']]
+        finale=[[datetime.datetime.now(datetime.UTC).strftime("%m-%d %H:%M"),formatted_date,' ',' ']]
         for dest, count in counter.most_common(60):
             if dest in target:
                 finale.append([target[dest][1],target[dest][0],dest,count])
