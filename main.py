@@ -3,8 +3,6 @@ from collections import Counter
 import datetime
 import json
 
-formatted_date=''
-
 def get_departures_by_date():
     """
     date_str format: YYYY-MM-DD
@@ -61,7 +59,7 @@ try:
         print("No flights found for this date.")
     else:
         counter = Counter(destinations)
-        finale=[[datetime.datetime.now(datetime.UTC).strftime("%m-%d %H:%M"),formatted_date,' ',' ']]
+        finale=[[datetime.datetime.now(datetime.UTC).strftime("%m-%d %H:%M"),(datetime.datetime.now(datetime.UTC)+ datetime.timedelta(hours=12)).strftime("%Y-%m-%d"),' ',' ']]
         for dest, count in counter.most_common(60):
             if dest in target:
                 finale.append([target[dest][1],target[dest][0],dest,count])
