@@ -3,6 +3,8 @@ from collections import Counter
 import datetime
 import json
 
+formatted_date=''
+
 def get_departures_by_date():
     """
     date_str format: YYYY-MM-DD
