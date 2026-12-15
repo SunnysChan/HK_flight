@@ -1,7 +1,7 @@
 [
     [
-        "12-14 04:56",
-        "2026-12-14",
+        "12-15 11:18",
+        "2026-12-15",
         " ",
         " "
     ],
@@ -9,13 +9,13 @@
         "Taipei",
         "RCTP",
         "TPE",
-        37
+        34
     ],
     [
         "Bang Kok",
         "VTBS",
         "BKK",
-        25
+        23
     ],
     [
         "ShangHai PuDong",
@@ -24,10 +24,16 @@
         21
     ],
     [
+        "Narita",
+        "RJAA",
+        "NRT",
+        20
+    ],
+    [
         "Manila",
         "RPLL",
         "MNL",
-        20
+        19
     ],
     [
         "Incheon",
@@ -36,22 +42,16 @@
         19
     ],
     [
-        "Narita",
-        "RJAA",
-        "NRT",
-        19
-    ],
-    [
         "Kansai",
         "RJBB",
         "KIX",
-        17
+        18
     ],
     [
         "BeiJing",
         "ZBAA",
         "PEK",
-        16
+        15
     ],
     [
         "Singapore",
@@ -63,7 +63,7 @@
         "Fukuoka",
         "RJFF",
         "FUK",
-        11
+        10
     ],
     [
         "Kaohsiung",
@@ -120,6 +120,12 @@
         6
     ],
     [
+        "///",
+        "///",
+        "MEL",
+        5
+    ],
+    [
         "Ha Noi",
         "VVNB",
         "HAN",
@@ -140,19 +146,7 @@
     [
         "///",
         "///",
-        "MEL",
-        4
-    ],
-    [
-        "///",
-        "///",
         "SFO",
-        4
-    ],
-    [
-        "///",
-        "///",
-        "YVR",
         4
     ],
     [
@@ -168,15 +162,15 @@
         4
     ],
     [
-        "Delhi",
-        "VIDP",
-        "DEL",
+        "Chengdu Shuangliu",
+        "ZUUU",
+        "CTU",
         4
     ],
     [
-        "Cebu",
-        "RPVM",
-        "CEB",
+        "Delhi",
+        "VIDP",
+        "DEL",
         4
     ],
     [
@@ -198,27 +192,21 @@
         4
     ],
     [
-        "NanJing",
-        "ZSNJ",
-        "NKG",
-        4
-    ],
-    [
         "///",
         "///",
-        "FRA",
-        3
-    ],
-    [
-        "///",
-        "///",
-        "BNE",
+        "PER",
         3
     ],
     [
         "GuangZhou",
         "ZGGG",
         "CAN",
+        3
+    ],
+    [
+        "///",
+        "///",
+        "YVR",
         3
     ],
     [
@@ -231,12 +219,6 @@
         "///",
         "///",
         "JFK",
-        3
-    ],
-    [
-        "Phuket",
-        "VTSP",
-        "HKT",
         3
     ],
     [
@@ -258,51 +240,33 @@
         3
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
-        3
-    ],
-    [
-        "Chengdu Shuangliu",
-        "ZUUU",
-        "CTU",
-        3
-    ],
-    [
         "Malaysia Penang",
         "WMKP",
         "PEN",
         3
     ],
     [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "Cebu",
+        "RPVM",
+        "CEB",
         3
     ],
     [
-        "HaiKou",
-        "ZJHK",
-        "HAK",
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
         3
-    ],
-    [
-        "///",
-        "///",
-        "AKL",
-        3
-    ],
-    [
-        "///",
-        "///",
-        "POM",
-        2
     ],
     [
         "///",
         "///",
         "ADD",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "FRA",
         2
     ],
     [
@@ -336,6 +300,12 @@
         2
     ],
     [
+        "Phuket",
+        "VTSP",
+        "HKT",
+        2
+    ],
+    [
         "Chiang Mai",
         "VTCC",
         "CNX",
@@ -354,15 +324,45 @@
         2
     ],
     [
-        "///",
-        "///",
-        "WNZ",
-        2
-    ],
-    [
         "Cambodia Phnom Penh",
         "VDTI",
         "KTI",
+        2
+    ],
+    [
+        "Xiamen",
+        "ZSAM",
+        "XMN",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "IST",
+        2
+    ],
+    [
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
+        2
+    ],
+    [
+        "NanJing",
+        "ZSNJ",
+        "NKG",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "YYZ",
+        2
+    ],
+    [
+        "Ningbo",
+        "ZSNB",
+        "NGB",
         2
     ]
 ]
