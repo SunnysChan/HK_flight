@@ -1,7 +1,7 @@
 [
     [
-        "12-15 11:18",
-        "2026-12-15",
+        "12-16 06:56",
+        "2026-12-16",
         " ",
         " "
     ],
@@ -15,37 +15,37 @@
         "Bang Kok",
         "VTBS",
         "BKK",
-        23
-    ],
-    [
-        "ShangHai PuDong",
-        "ZSPD",
-        "PVG",
-        21
-    ],
-    [
-        "Narita",
-        "RJAA",
-        "NRT",
-        20
-    ],
-    [
-        "Manila",
-        "RPLL",
-        "MNL",
-        19
+        24
     ],
     [
         "Incheon",
         "RKSI",
         "ICN",
+        20
+    ],
+    [
+        "ShangHai PuDong",
+        "ZSPD",
+        "PVG",
         19
+    ],
+    [
+        "Narita",
+        "RJAA",
+        "NRT",
+        18
     ],
     [
         "Kansai",
         "RJBB",
         "KIX",
         18
+    ],
+    [
+        "Manila",
+        "RPLL",
+        "MNL",
+        17
     ],
     [
         "BeiJing",
@@ -60,16 +60,16 @@
         14
     ],
     [
+        "Kaohsiung",
+        "RCKH",
+        "KHH",
+        11
+    ],
+    [
         "Fukuoka",
         "RJFF",
         "FUK",
         10
-    ],
-    [
-        "Kaohsiung",
-        "RCKH",
-        "KHH",
-        9
     ],
     [
         "Kuala Lumpur",
@@ -82,12 +82,6 @@
         "RJTT",
         "HND",
         8
-    ],
-    [
-        "HangZhou",
-        "ZSHC",
-        "HGH",
-        7
     ],
     [
         "///",
@@ -108,9 +102,21 @@
         6
     ],
     [
-        "Ho Chi Minh",
-        "VVTS",
-        "SGN",
+        "HangZhou",
+        "ZSHC",
+        "HGH",
+        6
+    ],
+    [
+        "Chitose",
+        "RJCC",
+        "CTS",
+        6
+    ],
+    [
+        "Chengdu Shuangliu",
+        "ZUUU",
+        "CTU",
         6
     ],
     [
@@ -120,21 +126,9 @@
         6
     ],
     [
-        "///",
-        "///",
-        "MEL",
-        5
-    ],
-    [
         "Ha Noi",
         "VVNB",
         "HAN",
-        5
-    ],
-    [
-        "Chitose",
-        "RJCC",
-        "CTS",
         5
     ],
     [
@@ -144,9 +138,27 @@
         5
     ],
     [
+        "Ho Chi Minh",
+        "VVTS",
+        "SGN",
+        5
+    ],
+    [
+        "///",
+        "///",
+        "MEL",
+        4
+    ],
+    [
         "///",
         "///",
         "SFO",
+        4
+    ],
+    [
+        "///",
+        "///",
+        "YVR",
         4
     ],
     [
@@ -156,21 +168,27 @@
         4
     ],
     [
+        "Naha",
+        "ROAH",
+        "OKA",
+        4
+    ],
+    [
         "Tai Chung",
         "RCMQ",
         "RMQ",
         4
     ],
     [
-        "Chengdu Shuangliu",
-        "ZUUU",
-        "CTU",
-        4
-    ],
-    [
         "Delhi",
         "VIDP",
         "DEL",
+        4
+    ],
+    [
+        "Cebu",
+        "RPVM",
+        "CEB",
         4
     ],
     [
@@ -192,10 +210,10 @@
         4
     ],
     [
-        "///",
-        "///",
-        "PER",
-        3
+        "HaiKou",
+        "ZJHK",
+        "HAK",
+        4
     ],
     [
         "GuangZhou",
@@ -204,9 +222,9 @@
         3
     ],
     [
-        "///",
-        "///",
-        "YVR",
+        "Ngurah Rai",
+        "WADD",
+        "DPS",
         3
     ],
     [
@@ -222,9 +240,9 @@
         3
     ],
     [
-        "Naha",
-        "ROAH",
-        "OKA",
+        "Phuket",
+        "VTSP",
+        "HKT",
         3
     ],
     [
@@ -246,15 +264,15 @@
         3
     ],
     [
-        "Cebu",
-        "RPVM",
-        "CEB",
+        "Kun Ming",
+        "ZPPP",
+        "KMG",
         3
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "///",
+        "///",
+        "AKL",
         3
     ],
     [
@@ -294,18 +312,6 @@
         2
     ],
     [
-        "Ngurah Rai",
-        "WADD",
-        "DPS",
-        2
-    ],
-    [
-        "Phuket",
-        "VTSP",
-        "HKT",
-        2
-    ],
-    [
         "Chiang Mai",
         "VTCC",
         "CNX",
@@ -315,12 +321,6 @@
         "Fu Zhou",
         "ZSFZ",
         "FOC",
-        2
-    ],
-    [
-        "Wu Han",
-        "ZHHH",
-        "WUH",
         2
     ],
     [
@@ -338,31 +338,31 @@
     [
         "///",
         "///",
-        "IST",
-        2
-    ],
-    [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
-        2
-    ],
-    [
-        "NanJing",
-        "ZSNJ",
-        "NKG",
-        2
-    ],
-    [
-        "///",
-        "///",
         "YYZ",
+        2
+    ],
+    [
+        "Xi an",
+        "ZLXY",
+        "XIY",
         2
     ],
     [
         "Ningbo",
         "ZSNB",
         "NGB",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "WUX",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "BNE",
         2
     ]
 ]
