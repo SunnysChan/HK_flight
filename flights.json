@@ -1,7 +1,7 @@
 [
     [
-        "12-17 18:54",
-        "2026-12-18",
+        "12-18 18:43",
+        "2026-12-19",
         " ",
         " "
     ],
@@ -9,7 +9,7 @@
         "Taipei",
         "RCTP",
         "TPE",
-        37
+        36
     ],
     [
         "Bang Kok",
@@ -21,7 +21,7 @@
         "Manila",
         "RPLL",
         "MNL",
-        21
+        22
     ],
     [
         "Incheon",
@@ -45,13 +45,7 @@
         "Kansai",
         "RJBB",
         "KIX",
-        19
-    ],
-    [
-        "BeiJing",
-        "ZBAA",
-        "PEK",
-        15
+        18
     ],
     [
         "Singapore",
@@ -60,16 +54,28 @@
         14
     ],
     [
+        "BeiJing",
+        "ZBAA",
+        "PEK",
+        14
+    ],
+    [
         "Fukuoka",
         "RJFF",
         "FUK",
-        11
+        10
     ],
     [
         "Kaohsiung",
         "RCKH",
         "KHH",
-        11
+        10
+    ],
+    [
+        "Haneda",
+        "RJTT",
+        "HND",
+        9
     ],
     [
         "HangZhou",
@@ -82,12 +88,6 @@
         "WMKK",
         "KUL",
         9
-    ],
-    [
-        "Haneda",
-        "RJTT",
-        "HND",
-        8
     ],
     [
         "Chitose",
@@ -126,10 +126,10 @@
         6
     ],
     [
-        "ShangHai HongQiao",
-        "ZSSS",
-        "SHA",
-        6
+        "///",
+        "///",
+        "MEL",
+        5
     ],
     [
         "Naha",
@@ -150,10 +150,10 @@
         5
     ],
     [
-        "///",
-        "///",
-        "MEL",
-        4
+        "ShangHai HongQiao",
+        "ZSSS",
+        "SHA",
+        5
     ],
     [
         "///",
@@ -192,15 +192,15 @@
         4
     ],
     [
-        "Delhi",
-        "VIDP",
-        "DEL",
+        "Phu Quoc",
+        "VVPQ",
+        "PQC",
         4
     ],
     [
-        "Cebu",
-        "RPVM",
-        "CEB",
+        "Delhi",
+        "VIDP",
+        "DEL",
         4
     ],
     [
@@ -222,40 +222,16 @@
         4
     ],
     [
-        "HaiKou",
-        "ZJHK",
-        "HAK",
-        4
-    ],
-    [
         "NanJing",
         "ZSNJ",
         "NKG",
         4
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "HaiKou",
+        "ZJHK",
+        "HAK",
         4
-    ],
-    [
-        "///",
-        "///",
-        "ZRH",
-        3
-    ],
-    [
-        "///",
-        "///",
-        "FRA",
-        3
-    ],
-    [
-        "GuangZhou",
-        "ZGGG",
-        "CAN",
-        3
     ],
     [
         "Ngurah Rai",
@@ -276,9 +252,21 @@
         3
     ],
     [
-        "Phu Quoc",
-        "VVPQ",
-        "PQC",
+        "Cebu",
+        "RPVM",
+        "CEB",
+        3
+    ],
+    [
+        "Cambodia Phnom Penh",
+        "VDTI",
+        "KTI",
+        3
+    ],
+    [
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
         3
     ],
     [
@@ -294,10 +282,22 @@
         3
     ],
     [
-        "///",
-        "///",
-        "AKL",
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
         3
+    ],
+    [
+        "///",
+        "///",
+        "ADD",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "FRA",
+        2
     ],
     [
         "///",
@@ -318,15 +318,21 @@
         2
     ],
     [
-        "Chiang Mai",
-        "VTCC",
-        "CNX",
+        "///",
+        "///",
+        "ZRH",
         2
     ],
     [
-        "Fu Zhou",
-        "ZSFZ",
-        "FOC",
+        "GuangZhou",
+        "ZGGG",
+        "CAN",
+        2
+    ],
+    [
+        "Chiang Mai",
+        "VTCC",
+        "CNX",
         2
     ],
     [
@@ -336,21 +342,15 @@
         2
     ],
     [
-        "///",
-        "///",
-        "WNZ",
-        2
-    ],
-    [
-        "Cambodia Phnom Penh",
-        "VDTI",
-        "KTI",
-        2
-    ],
-    [
         "Sanya",
         "ZJSY",
         "SYX",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "SDJ",
         2
     ],
     [
@@ -360,9 +360,9 @@
         2
     ],
     [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "///",
+        "///",
+        "IST",
         2
     ]
 ]
