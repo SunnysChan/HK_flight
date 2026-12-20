@@ -1,7 +1,7 @@
 [
     [
-        "12-19 18:11",
-        "2026-12-20",
+        "12-20 18:14",
+        "2026-12-21",
         " ",
         " "
     ],
@@ -9,7 +9,7 @@
         "Taipei",
         "RCTP",
         "TPE",
-        36
+        38
     ],
     [
         "Bang Kok",
@@ -39,13 +39,19 @@
         "Manila",
         "RPLL",
         "MNL",
-        20
+        19
     ],
     [
         "Kansai",
         "RJBB",
         "KIX",
-        19
+        18
+    ],
+    [
+        "BeiJing",
+        "ZBAA",
+        "PEK",
+        15
     ],
     [
         "Singapore",
@@ -54,16 +60,22 @@
         14
     ],
     [
-        "BeiJing",
-        "ZBAA",
-        "PEK",
-        14
+        "Fukuoka",
+        "RJFF",
+        "FUK",
+        12
     ],
     [
         "Kaohsiung",
         "RCKH",
         "KHH",
-        11
+        10
+    ],
+    [
+        "Haneda",
+        "RJTT",
+        "HND",
+        9
     ],
     [
         "HangZhou",
@@ -78,27 +90,15 @@
         9
     ],
     [
-        "Haneda",
-        "RJTT",
-        "HND",
-        8
-    ],
-    [
-        "Fukuoka",
-        "RJFF",
-        "FUK",
-        8
+        "///",
+        "///",
+        "LAX",
+        7
     ],
     [
         "Chitose",
         "RJCC",
         "CTS",
-        7
-    ],
-    [
-        "ShangHai HongQiao",
-        "ZSSS",
-        "SHA",
         7
     ],
     [
@@ -110,19 +110,7 @@
     [
         "///",
         "///",
-        "LAX",
-        6
-    ],
-    [
-        "///",
-        "///",
         "SYD",
-        6
-    ],
-    [
-        "Chengdu Shuangliu",
-        "ZUUU",
-        "CTU",
         6
     ],
     [
@@ -132,15 +120,27 @@
         6
     ],
     [
+        "Ho Chi Minh",
+        "VVTS",
+        "SGN",
+        6
+    ],
+    [
+        "ShangHai HongQiao",
+        "ZSSS",
+        "SHA",
+        6
+    ],
+    [
         "///",
         "///",
-        "MEL",
+        "SFO",
         5
     ],
     [
-        "Busan",
-        "RKPK",
-        "PUS",
+        "///",
+        "///",
+        "MEL",
         5
     ],
     [
@@ -150,33 +150,39 @@
         5
     ],
     [
-        "Naha",
-        "ROAH",
-        "OKA",
-        5
-    ],
-    [
         "Ha Noi",
         "VVNB",
         "HAN",
         5
     ],
     [
-        "Ho Chi Minh",
-        "VVTS",
-        "SGN",
+        "Chengdu Shuangliu",
+        "ZUUU",
+        "CTU",
+        5
+    ],
+    [
+        "Da Nang",
+        "VVDN",
+        "DAD",
         5
     ],
     [
         "///",
         "///",
-        "SFO",
+        "YVR",
         4
     ],
     [
-        "///",
-        "///",
-        "YVR",
+        "Busan",
+        "RKPK",
+        "PUS",
+        4
+    ],
+    [
+        "Naha",
+        "ROAH",
+        "OKA",
         4
     ],
     [
@@ -192,15 +198,21 @@
         4
     ],
     [
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
+        4
+    ],
+    [
         "Delhi",
         "VIDP",
         "DEL",
         4
     ],
     [
-        "Da Nang",
-        "VVDN",
-        "DAD",
+        "Cebu",
+        "RPVM",
+        "CEB",
         4
     ],
     [
@@ -228,10 +240,10 @@
         4
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
-        4
+        "///",
+        "///",
+        "FRA",
+        3
     ],
     [
         "GuangZhou",
@@ -270,15 +282,9 @@
         3
     ],
     [
-        "Cebu",
-        "RPVM",
-        "CEB",
-        3
-    ],
-    [
-        "Fu Zhou",
-        "ZSFZ",
-        "FOC",
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
         3
     ],
     [
@@ -297,12 +303,6 @@
         "///",
         "///",
         "ADD",
-        2
-    ],
-    [
-        "///",
-        "///",
-        "FRA",
         2
     ],
     [
@@ -336,9 +336,21 @@
         2
     ],
     [
+        "Fu Zhou",
+        "ZSFZ",
+        "FOC",
+        2
+    ],
+    [
         "Wu Han",
         "ZHHH",
         "WUH",
+        2
+    ],
+    [
+        "///",
+        "///",
+        "WNZ",
         2
     ],
     [
@@ -348,21 +360,9 @@
         2
     ],
     [
-        "///",
-        "///",
-        "HFE",
-        2
-    ],
-    [
-        "Xiamen",
-        "ZSAM",
-        "XMN",
-        2
-    ],
-    [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "Sanya",
+        "ZJSY",
+        "SYX",
         2
     ]
 ]
