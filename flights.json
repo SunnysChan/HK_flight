@@ -1,7 +1,7 @@
 [
     [
-        "12-20 18:14",
-        "2026-12-21",
+        "12-21 21:59",
+        "2026-12-22",
         " ",
         " "
     ],
@@ -9,7 +9,7 @@
         "Taipei",
         "RCTP",
         "TPE",
-        38
+        37
     ],
     [
         "Bang Kok",
@@ -24,28 +24,28 @@
         22
     ],
     [
+        "ShangHai PuDong",
+        "ZSPD",
+        "PVG",
+        22
+    ],
+    [
         "Narita",
         "RJAA",
         "NRT",
         21
     ],
     [
-        "ShangHai PuDong",
-        "ZSPD",
-        "PVG",
-        21
-    ],
-    [
         "Manila",
         "RPLL",
         "MNL",
-        19
+        20
     ],
     [
         "Kansai",
         "RJBB",
         "KIX",
-        18
+        19
     ],
     [
         "BeiJing",
@@ -63,19 +63,13 @@
         "Fukuoka",
         "RJFF",
         "FUK",
-        12
+        10
     ],
     [
         "Kaohsiung",
         "RCKH",
         "KHH",
         10
-    ],
-    [
-        "Haneda",
-        "RJTT",
-        "HND",
-        9
     ],
     [
         "HangZhou",
@@ -88,6 +82,12 @@
         "WMKK",
         "KUL",
         9
+    ],
+    [
+        "Haneda",
+        "RJTT",
+        "HND",
+        8
     ],
     [
         "///",
@@ -134,19 +134,7 @@
     [
         "///",
         "///",
-        "SFO",
-        5
-    ],
-    [
-        "///",
-        "///",
         "MEL",
-        5
-    ],
-    [
-        "Phuket",
-        "VTSP",
-        "HKT",
         5
     ],
     [
@@ -166,6 +154,12 @@
         "VVDN",
         "DAD",
         5
+    ],
+    [
+        "///",
+        "///",
+        "SFO",
+        4
     ],
     [
         "///",
@@ -198,21 +192,15 @@
         4
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "Phu Quoc",
+        "VVPQ",
+        "PQC",
         4
     ],
     [
         "Delhi",
         "VIDP",
         "DEL",
-        4
-    ],
-    [
-        "Cebu",
-        "RPVM",
-        "CEB",
         4
     ],
     [
@@ -228,15 +216,15 @@
         4
     ],
     [
-        "HaiKou",
-        "ZJHK",
-        "HAK",
-        4
-    ],
-    [
         "NanJing",
         "ZSNJ",
         "NKG",
+        4
+    ],
+    [
+        "HaiKou",
+        "ZJHK",
+        "HAK",
         4
     ],
     [
@@ -270,15 +258,27 @@
         3
     ],
     [
-        "Phu Quoc",
-        "VVPQ",
-        "PQC",
+        "Phuket",
+        "VTSP",
+        "HKT",
         3
     ],
     [
         "Malaysia Penang",
         "WMKP",
         "PEN",
+        3
+    ],
+    [
+        "Cebu",
+        "RPVM",
+        "CEB",
+        3
+    ],
+    [
+        "Cambodia Phnom Penh",
+        "VDTI",
+        "KTI",
         3
     ],
     [
@@ -294,9 +294,9 @@
         3
     ],
     [
-        "///",
-        "///",
-        "AKL",
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
         3
     ],
     [
@@ -348,21 +348,21 @@
         2
     ],
     [
-        "///",
-        "///",
-        "WNZ",
+        "Xiamen",
+        "ZSAM",
+        "XMN",
         2
     ],
     [
-        "Cambodia Phnom Penh",
-        "VDTI",
-        "KTI",
+        "///",
+        "///",
+        "IST",
         2
     ],
     [
-        "Sanya",
-        "ZJSY",
-        "SYX",
+        "///",
+        "///",
+        "YYZ",
         2
     ]
 ]
