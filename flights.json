@@ -1,7 +1,7 @@
 [
     [
-        "12-21 21:59",
-        "2026-12-22",
+        "12-22 20:18",
+        "2026-12-23",
         " ",
         " "
     ],
@@ -9,13 +9,13 @@
         "Taipei",
         "RCTP",
         "TPE",
-        37
+        35
     ],
     [
         "Bang Kok",
         "VTBS",
         "BKK",
-        23
+        24
     ],
     [
         "Incheon",
@@ -24,28 +24,28 @@
         22
     ],
     [
-        "ShangHai PuDong",
-        "ZSPD",
-        "PVG",
-        22
-    ],
-    [
         "Narita",
         "RJAA",
         "NRT",
-        21
+        20
+    ],
+    [
+        "ShangHai PuDong",
+        "ZSPD",
+        "PVG",
+        20
     ],
     [
         "Manila",
         "RPLL",
         "MNL",
-        20
+        18
     ],
     [
         "Kansai",
         "RJBB",
         "KIX",
-        19
+        18
     ],
     [
         "BeiJing",
@@ -60,15 +60,15 @@
         14
     ],
     [
-        "Fukuoka",
-        "RJFF",
-        "FUK",
-        10
-    ],
-    [
         "Kaohsiung",
         "RCKH",
         "KHH",
+        11
+    ],
+    [
+        "Fukuoka",
+        "RJFF",
+        "FUK",
         10
     ],
     [
@@ -90,12 +90,6 @@
         8
     ],
     [
-        "///",
-        "///",
-        "LAX",
-        7
-    ],
-    [
         "Chitose",
         "RJCC",
         "CTS",
@@ -110,7 +104,19 @@
     [
         "///",
         "///",
+        "LAX",
+        6
+    ],
+    [
+        "///",
+        "///",
         "SYD",
+        6
+    ],
+    [
+        "Chengdu Shuangliu",
+        "ZUUU",
+        "CTU",
         6
     ],
     [
@@ -138,15 +144,15 @@
         5
     ],
     [
-        "Ha Noi",
-        "VVNB",
-        "HAN",
+        "Naha",
+        "ROAH",
+        "OKA",
         5
     ],
     [
-        "Chengdu Shuangliu",
-        "ZUUU",
-        "CTU",
+        "Ha Noi",
+        "VVNB",
+        "HAN",
         5
     ],
     [
@@ -174,9 +180,9 @@
         4
     ],
     [
-        "Naha",
-        "ROAH",
-        "OKA",
+        "Phuket",
+        "VTSP",
+        "HKT",
         4
     ],
     [
@@ -204,6 +210,12 @@
         4
     ],
     [
+        "Cebu",
+        "RPVM",
+        "CEB",
+        4
+    ],
+    [
         "Jakarta",
         "WIII",
         "CGK",
@@ -216,16 +228,28 @@
         4
     ],
     [
+        "HaiKou",
+        "ZJHK",
+        "HAK",
+        4
+    ],
+    [
         "NanJing",
         "ZSNJ",
         "NKG",
         4
     ],
     [
-        "HaiKou",
-        "ZJHK",
-        "HAK",
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
         4
+    ],
+    [
+        "///",
+        "///",
+        "ZRH",
+        3
     ],
     [
         "///",
@@ -258,21 +282,9 @@
         3
     ],
     [
-        "Phuket",
-        "VTSP",
-        "HKT",
-        3
-    ],
-    [
-        "Malaysia Penang",
-        "WMKP",
-        "PEN",
-        3
-    ],
-    [
-        "Cebu",
-        "RPVM",
-        "CEB",
+        "Fu Zhou",
+        "ZSFZ",
+        "FOC",
         3
     ],
     [
@@ -282,9 +294,9 @@
         3
     ],
     [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "Malaysia Penang",
+        "WMKP",
+        "PEN",
         3
     ],
     [
@@ -294,9 +306,9 @@
         3
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "///",
+        "///",
+        "AKL",
         3
     ],
     [
@@ -324,27 +336,9 @@
         2
     ],
     [
-        "///",
-        "///",
-        "ZRH",
-        2
-    ],
-    [
         "Chiang Mai",
         "VTCC",
         "CNX",
-        2
-    ],
-    [
-        "Fu Zhou",
-        "ZSFZ",
-        "FOC",
-        2
-    ],
-    [
-        "Wu Han",
-        "ZHHH",
-        "WUH",
         2
     ],
     [
@@ -354,15 +348,21 @@
         2
     ],
     [
-        "///",
-        "///",
-        "IST",
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
         2
     ],
     [
         "///",
         "///",
         "YYZ",
+        2
+    ],
+    [
+        "Xi an",
+        "ZLXY",
+        "XIY",
         2
     ]
 ]
