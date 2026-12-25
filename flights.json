@@ -1,7 +1,7 @@
 [
     [
-        "12-24 19:53",
-        "2026-12-25",
+        "12-25 19:40",
+        "2026-12-26",
         " ",
         " "
     ],
@@ -15,24 +15,18 @@
         "Bang Kok",
         "VTBS",
         "BKK",
-        24
-    ],
-    [
-        "Incheon",
-        "RKSI",
-        "ICN",
-        22
-    ],
-    [
-        "Manila",
-        "RPLL",
-        "MNL",
-        21
+        23
     ],
     [
         "ShangHai PuDong",
         "ZSPD",
         "PVG",
+        22
+    ],
+    [
+        "Incheon",
+        "RKSI",
+        "ICN",
         21
     ],
     [
@@ -45,7 +39,13 @@
         "Kansai",
         "RJBB",
         "KIX",
-        19
+        20
+    ],
+    [
+        "Manila",
+        "RPLL",
+        "MNL",
+        20
     ],
     [
         "BeiJing",
@@ -63,13 +63,13 @@
         "Fukuoka",
         "RJFF",
         "FUK",
-        11
+        10
     ],
     [
         "Kaohsiung",
         "RCKH",
         "KHH",
-        11
+        10
     ],
     [
         "HangZhou",
@@ -84,12 +84,6 @@
         9
     ],
     [
-        "Chitose",
-        "RJCC",
-        "CTS",
-        8
-    ],
-    [
         "Haneda",
         "RJTT",
         "HND",
@@ -98,25 +92,25 @@
     [
         "///",
         "///",
-        "LHR",
-        6
+        "SYD",
+        7
     ],
     [
         "///",
         "///",
         "LAX",
-        6
+        7
+    ],
+    [
+        "Chitose",
+        "RJCC",
+        "CTS",
+        7
     ],
     [
         "///",
         "///",
-        "SYD",
-        6
-    ],
-    [
-        "Phuket",
-        "VTSP",
-        "HKT",
+        "LHR",
         6
     ],
     [
@@ -126,9 +120,9 @@
         6
     ],
     [
-        "ShangHai HongQiao",
-        "ZSSS",
-        "SHA",
+        "Ho Chi Minh",
+        "VVTS",
+        "SGN",
         6
     ],
     [
@@ -138,9 +132,9 @@
         5
     ],
     [
-        "Naha",
-        "ROAH",
-        "OKA",
+        "Phuket",
+        "VTSP",
+        "HKT",
         5
     ],
     [
@@ -162,9 +156,9 @@
         5
     ],
     [
-        "Ho Chi Minh",
-        "VVTS",
-        "SGN",
+        "ShangHai HongQiao",
+        "ZSSS",
+        "SHA",
         5
     ],
     [
@@ -183,6 +177,12 @@
         "Busan",
         "RKPK",
         "PUS",
+        4
+    ],
+    [
+        "Naha",
+        "ROAH",
+        "OKA",
         4
     ],
     [
@@ -210,12 +210,6 @@
         4
     ],
     [
-        "Cebu",
-        "RPVM",
-        "CEB",
-        4
-    ],
-    [
         "Jakarta",
         "WIII",
         "CGK",
@@ -228,22 +222,22 @@
         4
     ],
     [
-        "HaiKou",
-        "ZJHK",
-        "HAK",
-        4
-    ],
-    [
         "NanJing",
         "ZSNJ",
         "NKG",
         4
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "HaiKou",
+        "ZJHK",
+        "HAK",
         4
+    ],
+    [
+        "///",
+        "///",
+        "BNE",
+        3
     ],
     [
         "GuangZhou",
@@ -270,6 +264,24 @@
         3
     ],
     [
+        "Cebu",
+        "RPVM",
+        "CEB",
+        3
+    ],
+    [
+        "Cambodia Phnom Penh",
+        "VDTI",
+        "KTI",
+        3
+    ],
+    [
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
+        3
+    ],
+    [
         "Malaysia Penang",
         "WMKP",
         "PEN",
@@ -282,10 +294,16 @@
         3
     ],
     [
-        "///",
-        "///",
-        "AKL",
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
         3
+    ],
+    [
+        "///",
+        "///",
+        "ADD",
+        2
     ],
     [
         "///",
@@ -336,33 +354,15 @@
         2
     ],
     [
-        "///",
-        "///",
-        "WNZ",
-        2
-    ],
-    [
-        "Cambodia Phnom Penh",
-        "VDTI",
-        "KTI",
-        2
-    ],
-    [
         "Sanya",
         "ZJSY",
         "SYX",
         2
     ],
     [
-        "Xiamen",
-        "ZSAM",
-        "XMN",
-        2
-    ],
-    [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "///",
+        "///",
+        "SDJ",
         2
     ]
 ]
