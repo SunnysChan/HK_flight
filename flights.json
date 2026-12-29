@@ -1,7 +1,7 @@
 [
     [
-        "12-28 23:42",
-        "2026-12-29",
+        "12-29 21:07",
+        "2026-12-30",
         " ",
         " "
     ],
@@ -9,13 +9,13 @@
         "Taipei",
         "RCTP",
         "TPE",
-        37
+        36
     ],
     [
         "Bang Kok",
         "VTBS",
         "BKK",
-        24
+        25
     ],
     [
         "Incheon",
@@ -27,19 +27,19 @@
         "ShangHai PuDong",
         "ZSPD",
         "PVG",
-        22
+        21
     ],
     [
         "Narita",
         "RJAA",
         "NRT",
-        21
+        20
     ],
     [
         "Manila",
         "RPLL",
         "MNL",
-        20
+        19
     ],
     [
         "Kansai",
@@ -114,6 +114,12 @@
         6
     ],
     [
+        "Chengdu Shuangliu",
+        "ZUUU",
+        "CTU",
+        6
+    ],
+    [
         "BeiJing DaXing",
         "ZBAD",
         "PKX",
@@ -134,13 +140,13 @@
     [
         "///",
         "///",
-        "YVR",
+        "MEL",
         5
     ],
     [
-        "///",
-        "///",
-        "MEL",
+        "Phuket",
+        "VTSP",
+        "HKT",
         5
     ],
     [
@@ -156,12 +162,6 @@
         5
     ],
     [
-        "Chengdu Shuangliu",
-        "ZUUU",
-        "CTU",
-        5
-    ],
-    [
         "Da Nang",
         "VVDN",
         "DAD",
@@ -174,15 +174,15 @@
         4
     ],
     [
-        "Busan",
-        "RKPK",
-        "PUS",
+        "///",
+        "///",
+        "YVR",
         4
     ],
     [
-        "Phuket",
-        "VTSP",
-        "HKT",
+        "Busan",
+        "RKPK",
+        "PUS",
         4
     ],
     [
@@ -210,6 +210,12 @@
         4
     ],
     [
+        "Cebu",
+        "RPVM",
+        "CEB",
+        4
+    ],
+    [
         "Jakarta",
         "WIII",
         "CGK",
@@ -222,22 +228,22 @@
         4
     ],
     [
-        "NanJing",
-        "ZSNJ",
-        "NKG",
-        4
-    ],
-    [
         "HaiKou",
         "ZJHK",
         "HAK",
         4
     ],
     [
-        "///",
-        "///",
-        "BNE",
-        3
+        "NanJing",
+        "ZSNJ",
+        "NKG",
+        4
+    ],
+    [
+        "Chong Qing",
+        "ZUCK",
+        "CKG",
+        4
     ],
     [
         "GuangZhou",
@@ -264,15 +270,9 @@
         3
     ],
     [
-        "Malaysia Penang",
-        "WMKP",
-        "PEN",
-        3
-    ],
-    [
-        "Cebu",
-        "RPVM",
-        "CEB",
+        "Fu Zhou",
+        "ZSFZ",
+        "FOC",
         3
     ],
     [
@@ -282,9 +282,9 @@
         3
     ],
     [
-        "Qing Dao",
-        "ZSQD",
-        "TAO",
+        "Malaysia Penang",
+        "WMKP",
+        "PEN",
         3
     ],
     [
@@ -294,9 +294,9 @@
         3
     ],
     [
-        "Chong Qing",
-        "ZUCK",
-        "CKG",
+        "///",
+        "///",
+        "AKL",
         3
     ],
     [
@@ -336,33 +336,33 @@
         2
     ],
     [
-        "Fu Zhou",
-        "ZSFZ",
-        "FOC",
-        2
-    ],
-    [
-        "Wu Han",
-        "ZHHH",
-        "WUH",
-        2
-    ],
-    [
         "Xiamen",
         "ZSAM",
         "XMN",
         2
     ],
     [
-        "///",
-        "///",
-        "IST",
+        "Qing Dao",
+        "ZSQD",
+        "TAO",
         2
     ],
     [
         "///",
         "///",
         "YYZ",
+        2
+    ],
+    [
+        "Xi an",
+        "ZLXY",
+        "XIY",
+        2
+    ],
+    [
+        "Ningbo",
+        "ZSNB",
+        "NGB",
         2
     ]
 ]
